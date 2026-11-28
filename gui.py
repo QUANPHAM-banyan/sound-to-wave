@@ -296,7 +296,6 @@ class SoundWaveGifApp:
                 height=1,
                 relief="solid",
                 borderwidth=1,
-                cursor="pointinghand",
             )
             color_swatch.pack(side="left", padx=6)
             color_swatch.bind("<Button-1>", lambda e, idx=i: self._pick_single_bar_color(idx))
